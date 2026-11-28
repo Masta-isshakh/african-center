@@ -16,7 +16,7 @@ export const brand = {
     grade: { ar: 'الفئة الثالثة', en: 'Grade 3' },
   },
   foundingYear: '[FOUNDING_YEAR]',
-  domain: '[DOMAIN]',
+  domain: 'acec.qa',
   address: {
     ar: 'الريان – شارع آل شافي – مقابل بنك دخان، الدوحة، قطر',
     en: 'Al Rayyan, Al Shafi Street, opposite Dukhan Bank, Doha, Qatar',
@@ -32,11 +32,11 @@ export const brand = {
   /** Google Maps "Embed a map" iframe src URL */
   mapsEmbed: '[GOOGLE_MAPS_EMBED]',
   social: {
-    instagram: '[SOCIAL_INSTAGRAM]',
+    instagram: 'https://www.instagram.com/africancenter.qa/',
     linkedin: '[SOCIAL_LINKEDIN]',
     x: '[SOCIAL_X]',
     youtube: '[SOCIAL_YOUTUBE]',
-    facebook: '[SOCIAL_FACEBOOK]',
+    facebook: 'https://www.facebook.com/profile.php?id=61595193059868',
   },
   /** App store listing URLs — badges stay unlinked with a "Coming soon" chip until set */
   apps: { appStore: '[APP_STORE_URL]', googlePlay: '[GOOGLE_PLAY_URL]' },
