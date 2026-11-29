@@ -22,6 +22,14 @@ const nextConfig = {
   },
   experimental: {
     optimizePackageImports: ['lucide-react', 'framer-motion'],
+    // Public media is served by the CDN. OG cards only read the full-size image sources;
+    // keep those in the runtime, but exclude videos and responsive image variants.
+    outputFileTracingExcludes: {
+      '*': [
+        './public/media/projects/**/*.mp4',
+        './public/media/projects/**/*-{480,768,1080,1440,2048,2560}.webp',
+      ],
+    },
     // Native/wasm packages used by the OG image renderer stay outside the server bundle.
     serverComponentsExternalPackages: ['satori', 'sharp'],
     // Optional cap on build workers for low-memory machines (e.g. NEXT_BUILD_CPUS=1); unset = Next default.
