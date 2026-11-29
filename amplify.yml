@@ -10,6 +10,9 @@ frontend:
     build:
       commands:
         - npm run build
+        # Native SWC compilers are build-only; omit them from the SSR runtime package.
+        - rm -f node_modules/@next/swc-linux-x64-gnu/next-swc.linux-x64-gnu.node
+        - rm -f node_modules/@next/swc-linux-x64-musl/next-swc.linux-x64-musl.node
   artifacts:
     baseDirectory: .next
     files:
@@ -19,3 +22,4 @@ frontend:
       - .next/cache/**/*
       - .npm/**/*
       - node_modules/**/*
+
