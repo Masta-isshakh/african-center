@@ -34,7 +34,7 @@ export const brand = {
   social: {
     instagram: 'https://www.instagram.com/africancenter.qa/',
     linkedin: '[SOCIAL_LINKEDIN]',
-    x: '[SOCIAL_X]',
+    x: 'https://x.com/africancenterqa',
     youtube: '[SOCIAL_YOUTUBE]',
     facebook: 'https://www.facebook.com/profile.php?id=61595193059868',
   },
